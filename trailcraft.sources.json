@@ -1,0 +1,50 @@
+{
+  "$comment": "Where each Trailcraft skill comes from. 'git' skills are copied from a pinned ref by `npm run sync`; 'inline' skills live only in this repo. 'local' is tried first (a sibling checkout), then 'repo' is cloned into .cache/.",
+  "marketplace": {
+    "name": "trailcraft",
+    "description": "Braintrailz agent skills: methods for deciding, delegating, recording and thinking with AI agents.",
+    "owner": { "name": "codemarc", "url": "https://braintrailz.com" },
+    "homepage": "https://braintrailz.com/trailcraft"
+  },
+  "skills": [
+    {
+      "name": "trailcard",
+      "source": "git",
+      "repo": "https://github.com/braintrailz/trailcard.git",
+      "local": "../trailcard",
+      "path": "skills/trailcard",
+      "ref": "v1.0.0",
+      "category": "productivity"
+    },
+    {
+      "name": "flint",
+      "source": "git",
+      "repo": "https://github.com/braintrailz/flint.git",
+      "local": "../flint",
+      "path": "skills/flint",
+      "ref": "v0.1.0",
+      "category": "productivity"
+    },
+    {
+      "name": "trailmark",
+      "source": "git",
+      "repo": "https://github.com/braintrailz/trailmark.git",
+      "local": "../trailmark",
+      "path": "trailmark",
+      "ref": "main",
+      "category": "productivity"
+    },
+    {
+      "name": "campfire",
+      "source": "inline",
+      "credit": "Derived from codemarc/aristotle-skill (MIT)",
+      "category": "learning"
+    },
+    {
+      "name": "rejoin",
+      "source": "inline",
+      "credit": "Derived from t3dotgg/tstack catch-up & modernize by Theo Browne (MIT)",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "braintrailz-trailcraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trailcraft: the Braintrailz agent skills in one installable repo.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "sync:check": "node scripts/sync.mjs --check",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test",
+    "check": "node scripts/validate.mjs && node --test"
+  },
+  "license": "MIT"
+}

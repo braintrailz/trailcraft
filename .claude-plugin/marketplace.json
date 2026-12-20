@@ -1,0 +1,84 @@
+{
+  "name": "trailcraft",
+  "description": "Braintrailz agent skills: methods for deciding, delegating, recording and thinking with AI agents.",
+  "owner": {
+    "name": "codemarc",
+    "url": "https://braintrailz.com"
+  },
+  "plugins": [
+    {
+      "name": "trailcraft",
+      "description": "All Trailcraft skills in one plugin: trailcard, flint, trailmark, campfire, rejoin.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/trailcard",
+        "./skills/flint",
+        "./skills/trailmark",
+        "./skills/campfire",
+        "./skills/rejoin"
+      ],
+      "homepage": "https://braintrailz.com/trailcraft",
+      "category": "productivity"
+    },
+    {
+      "name": "trailcard",
+      "description": "Turns a bare instruction into a trailcard (purpose, acceptable outcome, authority, bounded judgment, execution, evidence) before an AI agent is allowed to act, and audits an agent's completion report against that card.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/trailcard"
+      ],
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://github.com/braintrailz/trailcard"
+    },
+    {
+      "name": "flint",
+      "description": "Turn an idea or known need into a justified next investment before coding. Requires: trailcard.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/flint"
+      ],
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://github.com/braintrailz/flint"
+    },
+    {
+      "name": "trailmark",
+      "description": "Drop a mark on the trail.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/trailmark"
+      ],
+      "category": "productivity",
+      "homepage": "https://github.com/braintrailz/trailmark"
+    },
+    {
+      "name": "campfire",
+      "description": "Bring a question, decision, or problem to the BrainTrailz campfire — consult the curated circle of living and historical thinkers who shaped the trail, grounded in their actual body of work.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/campfire"
+      ],
+      "version": "1.0.0",
+      "category": "learning",
+      "homepage": "https://braintrailz.com/trailcraft"
+    },
+    {
+      "name": "rejoin",
+      "description": "Step back onto a paused trail, branch, PR, or repo — verify live state and conceptual drift, deliver a 15-second re-entry brief, and get confirmation before modernizing or retiring obsolete work.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/rejoin"
+      ],
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://braintrailz.com/trailcraft"
+    }
+  ]
+}
