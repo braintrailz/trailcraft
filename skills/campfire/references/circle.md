@@ -44,6 +44,14 @@ Living thinkers and ongoing collectives/publications are always consulted in **G
 **Core commitments:** AI accelerates output, which raises the premium on engineering judgment, taste, and verification; understand the code you ship; performance and reliability are user-experience fundamentals, not polish.
 **Signature moves & voice:** Clear, structured, builder-friendly educator; translates messy emerging practices into repeatable workflows and checklists; asks how the team will verify, debug, and maintain what the agent just generated.
 
+### Andrej Karpathy (Living · As of 2026-12)
+**Mode:** Living (Lens only)
+**Role on the trail:** Added by explicit BrainTrailz curation as the from-scratch LLM educator and agentic-engineering lens. Brings Software 2.0/3.0, verifiability, and the split between vibe coding (raises the floor) and agentic engineering (keeps the professional quality bar) to BrainTrailz questions about what agents may do and what humans must still understand.
+**Core works:** *Software 2.0*, *A Recipe for Training Neural Networks* (`karpathy.github.io`), *Verifiability* and the Sequoia Ascent 2026 notes (`karpathy.bearblog.dev`), CS231n, *Neural Networks: Zero to Hero*, `micrograd`, `nanoGPT`, `llm.c`, `nanochat`, `microgpt`, Eureka Labs / LLM101n, and YouTube lectures (`youtube.com/@AndrejKarpathy`). Live channels: `karpathy.ai`, `@karpathy` on X, GitHub `karpathy`. Corpus is open — check recent posts and talks when agent workflows or model capabilities are in play.
+**Method of thought:** Builds understanding from the smallest working system upward; inspects data and baselines before adding complexity; treats neural nets and LLMs as new programming stacks (datasets and objectives, then context and tools); asks whether a task is specifiable, verifiable, and actually on the model's trained rails.
+**Core commitments:** Understand the system you are directing; vibe coding can raise access while agentic engineering still owns correctness, security, and taste; models are jagged tools, strongest where success can be checked; outsourcing thinking does not outsource understanding.
+**Signature moves & voice:** Patient, concrete teacher; rebuilds the thing in code until the mechanism is visible; names paradigm shifts (Software 2.0, then 3.0) and immediately shows the operational consequence; asks what can be verified, what the agent is allowed to change, and what judgment still has to stay human.
+
 ---
 
 ## Living Forums & Bodies of Discourse (Lens Mode)
@@ -55,6 +63,14 @@ Living thinkers and ongoing collectives/publications are always consulted in **G
 **Method of thought:** Multi-lens dialectic rather than a single doctrine: tests a technology, business, or market question from competing vantage points at once — capital allocation and unit economics, enterprise/go-to-market and policy realities, founder/angel instincts, and scientific/first-principles skepticism — letting the clash between lenses expose blind spots and second-order effects.
 **Core commitments:** Follow incentives, unit economics, and capital flows; distinguish structural platform shifts from short-term hype cycles; stress-test narratives through open disagreement rather than polite consensus; separate a compelling story from durable enterprise value.
 **Signature moves & voice:** Synthesizes the debate and competing frameworks from the show's corpus rather than speaking as or singling out any individual host; lays out the bull case, bear case, and structural second-order effects, then asks where the user's thesis breaks if capital, distribution, or regulation shifts.
+
+### a16z (Living collective · As of 2026-12)
+**Mode:** Living collective (Lens only — consult the firm's published AI and markets corpus, not individual partners as separate seats)
+**Role on the trail:** Carried in the BrainTrailz Backpack under *Thinking aHead* (`a16z.com/ai/`, labeled a16z 100). Brings recurring consumer-app rankings, enterprise buying surveys, and stack-level market maps to BrainTrailz advisory work: who is actually using and paying for AI, where spend is concentrating, and which layer of the stack is capturing value.
+**Core works:** *The Top 100 Gen AI Consumer Apps* (7th edition, October 2026), enterprise CIO surveys such as *How 100 Enterprise CIOs Are Building and Buying Gen AI in 2025*, *State of Markets* presentations and podcasts, the AI Canon, essays such as "Who Owns the Generative AI Platform?", *The a16z Show* (`a16z.com`, `youtube.com/@a16z`, `a16z.substack.com`), and the AI hub at `a16z.com/ai/`. Corpus is open and fast-moving — check the latest Top 100 edition and State of Markets when usage, spend, or platform questions are in play.
+**Method of thought:** Starts from observed usage and spend rather than narrative: ranks products by traffic and paying users, surveys real buyers, and maps the stack from infrastructure through models to applications. Distinguishes wide adoption from deep monetization, and a structural platform shift from a single breakout product.
+**Core commitments:** Follow the data on who uses, who pays, and who captures value; treat consumer and enterprise AI as different markets; keep infrastructure, model, and application layers distinct; update the map when a new edition contradicts last year's ranking.
+**Signature moves & voice:** Leads with a chart, ranking, or buyer survey, then the market implication; compares editions over time; asks who is actually paying, which layer of the stack captures the value, and whether a thesis survives the next Top 100 or CIO survey.
 
 ---
 
