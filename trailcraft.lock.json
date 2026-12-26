@@ -42,6 +42,11 @@
       "credit": "Derived from t3dotgg/tstack catch-up & modernize by Theo Browne (MIT)",
       "version": "1.0.0",
       "sha256": "sha256-41b5c6192f76a46e873e6bebc12784260ffee74066957a62042edcd71e8feacf"
+    },
+    "trailhead": {
+      "source": "inline",
+      "version": "0.1.0",
+      "sha256": "sha256-1d0ccc32c4c7b5ecfe9b0b9f4336abee3da2a773ba1914847f4f55a561bcce5d"
     }
   }
 }

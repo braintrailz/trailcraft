@@ -18,6 +18,7 @@ A [Braintrailz](https://braintrailz.com/trailcraft) composition by [codemarc](ht
 | [`trailmark`](skills/trailmark) | "mark this", "drop a mark", `/trailmark` | Saves an insight or decision to plain-text trails in `~/.trailz/`, whichever AI tool you're in. |
 | [`campfire`](skills/campfire) | "/campfire", "bring this to the campfire", "sit down with [thinker]" | Consults the BrainTrailz-curated circle of living and historical thinkers, grounded in their actual body of work. |
 | [`rejoin`](skills/rejoin) | "/rejoin", "rejoin this trail", "where did I leave off" | Steps back onto a paused branch, PR, or repo with a 15-second brief before modernizing or retiring stale work. |
+| [`trailhead`](skills/trailhead) | "/trailhead", "wake up the trail", "load the handbook" | Wakes up the BrainTrailz meaning before other skills run, then points at which skill runs next. |
 
 Dependencies: `flint` uses `trailcard`. Install both, or install the whole bundle.
 

@@ -45,6 +45,11 @@
       "source": "inline",
       "credit": "Derived from t3dotgg/tstack catch-up & modernize by Theo Browne (MIT)",
       "category": "productivity"
+    },
+    {
+      "name": "trailhead",
+      "source": "inline",
+      "category": "productivity"
     }
   ]
 }

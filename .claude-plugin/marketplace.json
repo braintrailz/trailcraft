@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "trailcraft",
-      "description": "All Trailcraft skills in one plugin: trailcard, flint, trailmark, campfire, rejoin.",
+      "description": "All Trailcraft skills in one plugin: trailcard, flint, trailmark, campfire, rejoin, trailhead.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -16,7 +16,8 @@
         "./skills/flint",
         "./skills/trailmark",
         "./skills/campfire",
-        "./skills/rejoin"
+        "./skills/rejoin",
+        "./skills/trailhead"
       ],
       "homepage": "https://braintrailz.com/trailcraft",
       "category": "productivity"
@@ -77,6 +78,18 @@
         "./skills/rejoin"
       ],
       "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://braintrailz.com/trailcraft"
+    },
+    {
+      "name": "trailhead",
+      "description": "Wake up the BrainTrailz meaning before other skills run.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/trailhead"
+      ],
+      "version": "0.1.0",
       "category": "productivity",
       "homepage": "https://braintrailz.com/trailcraft"
     }
